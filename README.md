@@ -2,7 +2,7 @@
 
 # D.S. Industries website
 
-Open index.html with VS Code Live Server or run `python3 -m http.server 8000 --bind 127.0.0.1` in this folder and visit http://127.0.0.1:8000/#products. The 3D viewer requires HTTP or HTTPS.
+For local testing, run `npx serve -s .` in this folder and open /products at the displayed address. Vercel uses vercel.json to serve index.html on direct page visits. The 3D viewer requires HTTP or HTTPS.
 
 ## Adding product photos and Blender models
 
