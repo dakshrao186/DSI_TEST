@@ -1,7 +1,7 @@
 /* ===== EDIT HERE: company details and products ===== */
 const CO={email:"pk.dsindustries@gmail.com",phone:"9810884950",wa:"919810884950",md:"Parveen Kumar",
 office:"83, Sector Rd, Sector 7, IMT Manesar, Gurugram, Haryana 122052",map:"https://maps.app.goo.gl/7wsxqqmTKVaTpEPu9",
-ownerMessage:"When you send us a drawing, I want us to understand how the part fits into your assembly and which dimensions matter most. If you’re planning a new component, tell us what it needs to do. We’ll talk through the details with you before we begin."};
+ownerMessage:"A small part can carry a big responsibility. Someone we may never meet will depend on it every day. That’s why I ask our team to stay curious, speak up when something looks wrong, and pass on what they learn. I want every person who joins our shop floor to become someone others can learn from."};
 const CATS=["Turned Parts","Machined Parts","Sheet Metal Parts"];
 const CATDESC={"Turned Parts":"Precision turned components made on CNC turning and Traub machines.","Machined Parts":"Machined components finished with cutting, chamfering and tapping.","Sheet Metal Parts":"Pressed and formed sheet metal parts made on power presses."};
 const MACHINES=["CNC Turning","Traub Machines","Power Presses","Circular Saw","SOCO Cutting and Chamfering","Tapping Machines"];
